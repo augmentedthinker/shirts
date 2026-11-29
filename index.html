@@ -5,20 +5,35 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AugmentedThinker · Shirts</title>
 <style>
-  body { margin: 0; min-height: 100vh; background: #e6e6e6; display: grid; place-items: center; }
+  body { margin: 0; min-height: 100vh; background: #e6e6e6; color: #222; font: 15px/1.4 system-ui, sans-serif; display: grid; place-items: center; }
   main { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2vw; padding: 4vw; max-width: 1400px; }
-  a { display: block; border-radius: 10px; overflow: hidden; transition: transform .2s; }
-  a:hover, a:focus-visible { transform: translateY(-4px); }
-  img { display: block; width: 100%; height: auto; }
-  @media (max-width: 700px) { main { grid-template-columns: 1fr; gap: 6vw; } }
+  figure { margin: 0; text-align: center; }
+  img { display: block; width: 100%; height: auto; border-radius: 10px; }
+  figcaption { margin: 10px 0 8px; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+  nav a { min-width: 44px; padding: 8px 6px; border: 1px solid #222; border-radius: 6px; color: #222; text-decoration: none; }
+  nav a:hover, nav a:focus-visible { background: #222; color: #fff; }
+  @media (max-width: 700px) { main { grid-template-columns: 1fr; gap: 10vw; } }
 </style>
 </head>
 <body>
 <main>
-  <!-- Each click opens Fourthwall checkout with one shirt, size M, in the cart. Variant IDs from the Fourthwall API, Nov 29 2026. -->
-  <a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=03e7c33d-76ca-479a-aa4d-1fb03b8e2d8c:1"><img src="img/robo-mustache.webp" alt="Neon Robo-Mustache Tee"></a>
-  <a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=67060354-ff46-4b61-b143-4ab21f85c27d:1"><img src="img/cyberpunk-robot.webp" alt="Neon Cyberpunk Robot T-Shirt"></a>
-  <a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=5370bbee-c174-42f3-8018-8ba1909eb187:1"><img src="img/cyber-mustache.webp" alt="Neon Cyber Mustache T-Shirt"></a>
+<!-- A size button opens Fourthwall checkout with one shirt in that size. Variant IDs from the Fourthwall API, Nov 29 2026. 2XL is $32, 3XL $34. -->
+  <figure>
+    <img src="img/robo-mustache.webp" alt="Neon Robo-Mustache Tee">
+    <figcaption>Neon Robo-Mustache Tee · $30</figcaption>
+    <nav aria-label="Choose a size for Neon Robo-Mustache Tee"><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=f6c3b58c-1eb3-47e2-84ff-714752717784:1">S</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=03e7c33d-76ca-479a-aa4d-1fb03b8e2d8c:1">M</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=77b111ac-2824-4fa0-ad6e-60a9f4d41c25:1">L</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=186c01bd-b902-4a28-bb37-6e0676ed0258:1">XL</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=a1af0611-1260-4cc6-a5ae-197cf10a68a2:1">2XL</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=56a5073d-ae54-4d99-9599-f235cce95698:1">3XL</a></nav>
+  </figure>
+  <figure>
+    <img src="img/cyberpunk-robot.webp" alt="Neon Cyberpunk Robot T-Shirt">
+    <figcaption>Neon Cyberpunk Robot T-Shirt · $30</figcaption>
+    <nav aria-label="Choose a size for Neon Cyberpunk Robot T-Shirt"><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=db112148-68e6-4f64-9d1a-f870ae09cf87:1">S</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=67060354-ff46-4b61-b143-4ab21f85c27d:1">M</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=bfb7b0bc-80dc-4ab5-8cf9-0f1893fe1493:1">L</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=1adc6e6a-c362-4ddb-b5dc-db2181b98a33:1">XL</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=5fe7c661-a5e1-456d-86b7-315b3905a35d:1">2XL</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=96e2b0fe-a554-46fd-a3ec-45ca9705b2a2:1">3XL</a></nav>
+  </figure>
+  <figure>
+    <img src="img/cyber-mustache.webp" alt="Neon Cyber Mustache T-Shirt">
+    <figcaption>Neon Cyber Mustache T-Shirt · $30</figcaption>
+    <nav aria-label="Choose a size for Neon Cyber Mustache T-Shirt"><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=2a1558e4-efcb-4311-8e0e-85efaa6deaa6:1">S</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=5370bbee-c174-42f3-8018-8ba1909eb187:1">M</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=08539a61-c2ae-4834-b09e-f13004ffd785:1">L</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=96b00a57-889d-4366-b680-e12c5b978099:1">XL</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=0bb6f159-b788-4919-828a-51c74c4cfbef:1">2XL</a><a href="https://augmentedthinker-shop.fourthwall.com/cart/checkout?products=691183b6-bfb4-4155-ba56-efa4d8dd0400:1">3XL</a></nav>
+  </figure>
 </main>
 </body>
 </html>
